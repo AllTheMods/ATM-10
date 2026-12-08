@@ -9,7 +9,13 @@ const runicYEET = [
     'modern_industrialization:runic_ev_transformer',
     'modern_industrialization:runic_storage_unit',
     'modern_industrialization:ev_runic_transformer',
-    'forbidden_arcanus:corrupted_arcane_crystal_block'
+    'forbidden_arcanus:corrupted_arcane_crystal_block',
+    'modern_industrialization:atomic_lv_transformer',
+    'modern_industrialization:atomic_mv_transformer',
+    'modern_industrialization:atomic_storage_unit',
+    'modern_industrialization:lv_atomic_transformer',
+    'modern_industrialization:mv_atomic_transformer',
+    'extended_industrialization:atomic_tesla_receiver_hatch'
 ]
 
 RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
