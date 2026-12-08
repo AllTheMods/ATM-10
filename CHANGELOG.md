@@ -4,6 +4,8 @@
 In-depth changelog of the new versions of the pack.
 
 _Note: use some browser extension like [Markdown Viewer](https://chromewebstore.google.com/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk) if changelog is too big._
+## 📦 [8.7] - 🗓️ 2026-12-08
+
 ## 📦 [8.6] - 🗓️ 2026-11-14
 
 ## 📦 [8.5] - 🗓️ 2026-11-04
@@ -175,3 +177,4 @@ _Note: use some browser extension like [Markdown Viewer](https://chromewebstore.
 [8.4]: ./changelogs/CHANGELOG-ATM10-8.3-8.4.md
 [8.5]: ./changelogs/CHANGELOG-ATM10-8.4-8.5.md
 [8.6]: ./changelogs/CHANGELOG-ATM10-8.5-8.6.md
+[8.7]: ./changelogs/CHANGELOG-ATM10-8.6-8.7.md
