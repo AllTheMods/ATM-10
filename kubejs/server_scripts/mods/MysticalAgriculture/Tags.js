@@ -17,6 +17,8 @@ const seedID = [
 ]
 
 ServerEvents.tags('item', allthemods => {
+    allthemods.add('c:rubbers', '#c:rubber')
+
     for (let seeds of seedID) {
         allthemods.add('c:seeds', seeds)
         allthemods.add('mysticalagriculture:seeds', seeds)
