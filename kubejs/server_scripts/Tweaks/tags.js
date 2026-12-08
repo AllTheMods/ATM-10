@@ -25,6 +25,9 @@ ServerEvents.tags('block', allthemods => {
     ['@ae2', '@advancedae', '@extendedae', '@megacells', '@appflux', '@appmek']
   )
 
+  // EnviroTech
+  allthemods.add('c:tick_acceleration_disallowed', '@envirotech')
+
   // Just Dire Things
   allthemods.add('justdirethings:lawnmowerable', '#c:grass')
   allthemods.add('justdirethings:tick_speed_deny', '@industrialforegoingsouls')
