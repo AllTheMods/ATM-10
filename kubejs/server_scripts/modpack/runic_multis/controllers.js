@@ -81,6 +81,24 @@ ServerEvents.recipes(allthemods => {
             .itemOut(item.id)
     }
 
+    // Runic Enchantment Printer
+    allthemods.recipes.modern_industrialization.auto_forge(512, 300)
+        .fluidIn('100000x kubejs:liquid_aureal')
+        .fluidIn('1000x kubejs:liquid_souls')
+        .fluidIn('1000x evilcraft:blood')
+        .fluidIn('50000x #c:experience')
+        .itemIn('forbidden_arcanus:mundabitur_dust')
+        .itemIn('forbidden_arcanus:quantum_injector')
+        .itemIn('enderio:z_logic_controller')
+        .itemIn('create_enchantment_industry:printer')
+        .itemIn('modern_industrialization:runic_enchanter')
+        .itemIn('allthetweaks:atm_star')
+        .itemIn('minecraft:quartz_block')
+        .itemIn('minecraft:book')
+        .itemIn('minecraft:lapis_block')
+        .itemOut('modern_industrialization:runic_enchantment_printer')
+        .id('kubejs:runic_enchantment_printer/controller')
+
     let runic_parts = [
         {
             id: 'modern_industrialization:runic_item_input_hatch',
