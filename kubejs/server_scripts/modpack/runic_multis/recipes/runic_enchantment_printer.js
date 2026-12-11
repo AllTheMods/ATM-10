@@ -1,0 +1,18 @@
+ServerEvents.recipes(allthemods => {
+    allthemods.recipes.modern_industrialization.runic_enchantment_printer(512, 100)
+        .itemIn('minecraft:book')
+        .itemIn('15x minecraft:lapis_lazuli')
+        .fluidIn('2940x #c:experience')
+        .fluidIn('10500x starbunclemania:source_fluid')
+        .itemOut('minecraft:enchanted_book[stored_enchantments={levels:{"minecraft:mending":1}}]')
+        .id('kubejs:runic_enchantment_printer/mending')
+
+    allthemods.recipes.modern_industrialization.runic_enchantment_printer(512, 100)
+        .itemIn('minecraft:book')
+        .itemIn('15x minecraft:lapis_lazuli')
+        .itemIn('60x minecraft:quartz')
+        .fluidIn('5040x #c:experience')
+        .fluidIn('10500x starbunclemania:source_fluid')
+        .itemOut('minecraft:enchanted_book[stored_enchantments={levels:{"minecraft:sharpness":5}}]')
+        .id('kubejs:runic_enchantment_printer/sharpness_5')
+})
