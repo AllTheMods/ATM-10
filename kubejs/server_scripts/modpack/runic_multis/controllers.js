@@ -81,6 +81,24 @@ ServerEvents.recipes(allthemods => {
             .itemOut(item.id)
     }
 
+    // Automatic Enchanting Apparatus
+    allthemods.recipes.modern_industrialization.auto_forge(512, 300)
+        .fluidIn('100000x kubejs:liquid_aureal')
+        .fluidIn('1000x kubejs:liquid_souls')
+        .fluidIn('1000x evilcraft:blood')
+        .fluidIn('50000x #c:experience')
+        .itemIn('ars_nouveau:creative_source_jar')
+        .itemIn('allthetweaks:atm_star')
+        .itemIn('ars_nouveau:source_gem_block')
+        .itemIn('ars_nouveau:imbuement_chamber')
+        .itemIn('forbidden_arcanus:polished_darkstone')
+        .itemIn('ars_nouveau:enchanting_apparatus')
+        .itemIn('ars_nouveau:arcane_pedestal')
+        .itemIn('allthemodium:unobtainium_allthemodium_alloy_block')
+        .itemIn('ars_nouveau:arcane_pedestal')
+        .itemOut('modern_industrialization:auto_enchanting_apparatus')
+
+
     let runic_parts = [
         {
             id: 'modern_industrialization:runic_item_input_hatch',
