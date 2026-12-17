@@ -50,6 +50,40 @@ ServerEvents.recipes(allthemods => {
 		
 		allthemods.shapeless(material, [material]).id(`allthemods:clear_powah/energizing_rod_${name}`)
 	})
+
+	// EnviroTech Clearing
+	const envirotechclearing = [
+			"litherite",
+			"erodium",
+			"kyronite",
+			"pladium",
+			"ionite",
+			"aethium",
+			"nanorite",
+			"xerothium"
+	]
+	envirotechclearing.forEach((name) => {
+			let material = Item.of(`envirotech:${name}_void_miner_ccu`)
+
+			allthemods.shapeless(material, [material]).id(`allthemods:clear_envirotech/${name}_void_miner_ccu`)
+	})
+
+	// EnviroCore Clearing
+	const envirocoreclearing = [
+			"lens",
+			"flash_memory",
+			"item_output",
+			"laser_lens_holder",
+			"lens_grinder",
+			"memory_programmer",
+			"assembler"
+	]
+	envirocoreclearing.forEach((name) => {
+			let material = Item.of(`envirocore:${name}`)
+
+			allthemods.shapeless(material, [material]).id(`allthemods:clear_envirocore/${name}`)
+	})
+
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.
