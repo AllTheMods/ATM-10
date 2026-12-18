@@ -5,6 +5,15 @@ KubeJSTweaks.beforeRecipes(event => {
 
   event.dumpErroringRecipes()
 
+  // The Divinus Orb of Vitae is tier 5, the highest tier in Neo Vitae.
+  event.getEntry("neovitae:alchemytable/deus_sanguinis_tome").forEach(entry => {
+    let recipe = entry.json()
+    let minimumTier = recipe.get("upgradeLevel")
+    if (minimumTier != null && minimumTier.getAsInt() == 6) {
+      recipe["addProperty(java.lang.String,java.lang.Number)"]("upgradeLevel", 5)
+    }
+  })
+
   // MA's rubber seed material uses the singular tag instead of c:rubbers.
   event.getEntry(["mysticalagriculture:seed/infusion/rubber", "mysticalagriculture:seed/crafting/rubber"])
     .forEach(entry => {
