@@ -86,6 +86,18 @@
   "results": [],
   "time": 120
 })
+        // Refine raw ATM metals into dust using Sheol Fire.
+        ;['allthemodium', 'vibranium', 'unobtainium'].forEach(material => {
+            allthemods.custom({
+                type: 'oritech:refinery',
+                fluidInput: { amount: 250, fluid: 'oritech:still_sheol_fire' },
+                fluidOutputs: [{ amount: 100, fluid: 'minecraft:lava' }],
+                ingredients: [{ tag: 'c:raw_materials/' + material }],
+                results: [{ count: 2, id: 'allthemodium:' + material + '_dust' }],
+                time: 80
+            }).id('allthemods:oritech/refinery/rawsheol/' + material)
+        })
+
         // Rebalance enchanting stuff
         allthemods.replaceInput({id: 'oritech:crafting/catalyst_alt'}, 'minecraft:enchanting_table', 'apothic_enchanting:raven_enchanting_table')
         allthemods.replaceInput({id: 'oritech:crafting/catalyst'}, 'minecraft:enchanting_table', 'apothic_enchanting:raven_enchanting_table')
