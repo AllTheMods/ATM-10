@@ -1,0 +1,26 @@
+{
+  "type": "envirotech:void_miner_drops",
+  "programs": [
+    "envirotech:botanic",
+    "envirotech:garden_botanic"
+  ],
+  "item": {
+    "raw:item_tag": "c:seeds",
+    "count": 1,
+    "selector": {
+      "type": "all_with_blacklist",
+      "values": [
+        "mysticalagriculture"
+      ]
+    }
+  },
+  "config": [
+    {
+      "weight": 30
+    },
+    {
+      "focus": "envirotech:seeds",
+      "weight": 240
+    }
+  ]
+}

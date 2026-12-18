@@ -1,0 +1,26 @@
+{
+  "type": "envirotech:void_miner_drops",
+  "programs": [
+    "envirotech:botanic",
+    "envirotech:foresty_botanic"
+  ],
+  "item": {
+    "raw:item_tag": "minecraft:saplings",
+    "count": 1,
+    "selector": {
+      "type": "all_with_blacklist",
+      "values": [
+        "productivetrees"
+      ]
+    }
+  },
+  "config": [
+    {
+      "weight": 60
+    },
+    {
+      "focus": "envirotech:saplings",
+      "weight": 480
+    }
+  ]
+}
