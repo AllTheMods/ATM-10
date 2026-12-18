@@ -68,6 +68,9 @@ RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
     ])
 
     allthemods.remove('ars_elemental:glyph_nullify_defense')
+
+    allthemods.remove('sauce:grand_experience_gem')
+    allthemods.remove('sauce:supreme_experience_gem')
 })
 
 // RecipeViewerEvents.removeEntriesCompletely('mekanism:chemical', allthemods => {

@@ -3,6 +3,9 @@
 
 ServerEvents.recipes(allthemods => {
   allthemods.stonecutting('ars_nouveau:sourcestone', 'ars_nouveau:smooth_sourcestone').id('ars_nouveau:smooth_sourcestone_to_sourcestone');
+
+  allthemods.remove({ id: 'sauce:grand_experience_gem' });
+  allthemods.remove({ id: 'sauce:supreme_experience_gem' });
 });
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.
