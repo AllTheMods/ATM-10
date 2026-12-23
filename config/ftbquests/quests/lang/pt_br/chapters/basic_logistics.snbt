@@ -4,24 +4,24 @@
 		"{image:atm:textures/questpics/logistics/id_fluid.png width:200 height:50 align:center}"
 	]
 	quest.034F2CDF0830254B.title: "&eImportação de Fluidos"
-	quest.03C40D6A5D722543.quest_desc: ["Cartões Variáveis são necessários para iniciar Interações como Importar Itens. Você os colocará em um dos slots do Importador para adicioná-los.\\n\\nA partir daí, você pode editar tudo através do botão +. Você pode alterar quanto é importado, qual Slot de Item, qual Canal, praticamente tudo com apenas esse Cartão.\\n\\nSe você for como eu, querendo apenas mover itens, nada muito extravagante, basta colocá-lo e talvez alterar o Limite de quanto é movido."]
+	quest.03C40D6A5D722543.quest_desc: ["Cartões Variáveis são necessários para iniciar Interações como Importar Itens. Você os colocará em um dos espaços do Importador para adicioná-los.\\n\\nA partir daí, você pode editar tudo através do botão +. Você pode alterar quanto é importado, qual Espaço de Item, qual Canal, praticamente tudo com apenas esse Cartão.\\n\\nSe você for como eu, querendo apenas mover itens, nada muito extravagante, basta colocá-lo e talvez alterar o Limite de quanto é movido."]
 	quest.046C417B2ADF3AA7.quest_desc: ["Os cartões têm seus limites. A Extração de Itens só pode extrair 8 itens por Operação. A Extração de Fluidos apenas 5 Baldes. Deus sabe com Químicos e Energia.\\n\\nIsso é &2&lMinecraft&r Moddado, esses limites não serão suficientes, precisamos fazer Overclock neles.\\n\\nJogue alguns Overclockers no canto superior direito do Cartão e ele aumentará o limite que eles podem transferir!"]
 	quest.046C417B2ADF3AA7.quest_subtitle: "Máx: 4"
 	quest.06767BA0AFE8C1EE.quest_desc: ["1... 2... há um 4 em algum lugar também.\\n\\nPara definir um Número, coloque o Item e então você pode Clicar com o Esquerdo ou Direito para mudar a quantidade. Shift e faça o mesmo para ir de 10 em 10. Quando tiver um Número definido, jogue-o em um Cartão!\\n\\nEle então esperará até que o Número definido de Itens esteja lá para começar a pegar Itens. Ele também deixará essa quantidade no primeiro Inventário."]
 	quest.0BB562FB44B0AAA7.quest_desc: ["Os cartões não são os únicos com limites, então eles também não são os únicos com Overclockers!\\n\\nEstes vão para o próprio &cNó&r no canto inferior direito e aumentam a velocidade com que ele realiza Operações."]
 	quest.0BB562FB44B0AAA7.quest_subtitle: "Máx: 8"
 	quest.1834B5C1F8435D7A.quest_desc: [
-		"Mechanical Pipes são como o &5&lMeka&r permite que os Fluidos fluam.\\n\\nAlgumas Máquinas no &5&lMeka&r precisarão de Fluidos, como o Separador Eletrolítico precisando de Água ou as Evaporation Plants para fazer Lítio."
+		"Canos Mecânicos são como o &5&lMeka&r permite que os Fluidos fluam.\\n\\nAlgumas Máquinas no &5&lMeka&r precisarão de Fluidos, como o Separador Eletrolítico precisando de Água ou as Usinas de Evaporação Térmica para fazer Lítio."
 		"{image:atm:textures/questpics/logistics/meka_pipe.png width:200 height:50 align:center}"
 	]
 	quest.1834B5C1F8435D7A.quest_subtitle: "Fluidos"
 	quest.1C70D739CE464E25.quest_desc: ["Funciona exatamente como os &2Cartões de Item&r, você precisa de Cartões de Extração e Inserção. Só que desta vez você pega de Tanques contendo &9Fluidos&r para outro Tanque. Não, ele não move Fontes de &9Fluido&r para dentro ou fora do Mundo."]
 	quest.1C70D739CE464E25.title: "Cartão de &9Fluido"
-	quest.230582AAFC0A1632.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição."]
+	quest.230582AAFC0A1632.quest_desc: ["Esta Missão foi criada pela &6Equipe AllTheMods&r ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\\n\\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\\n\\nEsta missão está intencionalmente oculta; se você está vendo isso, está no modo de edição."]
 	quest.2329AA0AFBEF1E13.quest_desc: [
 		"&e&lPipez&r é o Mod de &f&lLogística&r mais simples. É tão simples que o mod inteiro cabe nesta página de Missões, com espaço para mais Mods!"
 		""
-		"Anexe o Cano específico onde você quer mover itens e use a Chave de Cano para configurar qual lado Puxa, Empurra ou não conecta."
+		"Anexe o Cano específico onde você quer mover itens e use a Chave de Tubo para configurar qual lado Puxa, Empurra ou não conecta."
 		""
 		"Outras Chaves também funcionam com &e&lPipez&r!"
 		""
@@ -34,7 +34,7 @@
 		"Estes &e&lPipez&r são principalmente devido ao &5&lMekanism&r. O &5&lMekanism&r adiciona o último estado da matéria na forma de &aGás&r. O &aGás&r não pode ser movido com nenhum dos outros &e&lPipez&r, então se você precisar mover Hidrogênio ou Lítio, você precisará de &aGas Pipez&r. \\n\\n(Eu sempre tive problemas para saber se o item do &5&lMekanism&r é &aGás&r, &bFluido&r ou até mesmo Tipo de Infusão. Quando está em uma Máquina, pode dizer &aGás&r ou &bFluido&r, o que pode ajudar a ensinar. Se não disser, você pode verificar no JEI por outras receitas que possam envolvê-lo!)"
 		"{image:atm:textures/questpics/logistics/pipez_gas.png width:200 height:50 align:center}"
 	]
-	quest.2F4458E9921DEB86.title: "&aGas Pipez&r"
+	quest.2F4458E9921DEB86.title: "&aTubos de Gás&r"
 	quest.3065EA195D0A36BA.quest_desc: ["Tags são uma parte muito importante para agrupar Itens no Minecraft. Então, é claro que podemos tirar vantagem disso para Filtros! \\n\\nVocê pode colocar um Item e selecionar uma Tag ou, se souber, digitá-la você mesmo. \\n\\nRealmente útil para tarefas como remover Equipamentos de um sistema usando a Tag de Ferramentas. \\n\\n(Você também pode encontrar Tags usando /kubejs hand para descobrir quais são as Tags do Item em sua mão.)"]
 	quest.308935C85364B04D.quest_desc: ["Com cada Cartão contendo seus próprios dados, pode ser bem chato ficar mudando as configurações de cada Cartão constantemente. Então, vamos apenas cloná-los! \\n\\nClique com o botão esquerdo em um Cartão com o Clonador para copiar seus Dados, depois clique com o botão direito em um Cartão para dar a ele esses Dados!"]
 	quest.30DE4F5BC3EDB555.quest_desc: [
@@ -43,7 +43,7 @@
 	]
 	quest.30DE4F5BC3EDB555.quest_subtitle: "Blocos+Itens"
 	quest.316B513FE568EF57.quest_desc: [
-		"Calor é outro fator no &5&lMekanism&r e alimenta muitas Máquinas e Multiblocos. Plantas de Evaporação Térmica e Reatores de Fusão ambos usam Calor para funcionar. E Condutores é como você moverá o Calor!"
+		"Calor é outro fator no &5&lMekanism&r e alimenta muitas Máquinas e Multiblocos. Usinas de Evaporação Térmica e Reatores de Fusão ambos usam Calor para funcionar. E Condutores é como você moverá o Calor!"
 		"{image:atm:textures/questpics/logistics/meka_conductor.png width:200 height:50 align:center}"
 	]
 	quest.316B513FE568EF57.quest_subtitle: "Calor"
@@ -51,13 +51,13 @@
 		"&bÁgua&r=&bAzul&r &bÁgua&r=&bFluido&r portanto &bAzul&r=&bFluido&r\\n\\nMuitos Mods têm seus próprios &bFluidos&r, com até mesmo o Minecraft tendo os seus, com &bÁgua&r e &cLava&r. Você provavelmente precisará mover esses &bFluidos&r e uma boa maneira de fazer isso é com &bCanos de Fluido&r. \\n\\nIsso pode ser conectado a Pias para mover &bÁgua&r Infinita!"
 		"{image:atm:textures/questpics/logistics/pipez_fluid.png width:200 height:50 align:center}"
 	]
-	quest.33433A443B65D252.title: "&bPipez de Fluido"
+	quest.33433A443B65D252.title: "&bTubos de Fluido"
 	quest.34CFE1439262AA72.quest_desc: [
 		"&5&lMekanism&r é um Mod de Tecnologia enorme e popular, então é claro que tem &lLogística&r com ele."
 		""
-		"As diferentes Máquinas são exigentes com as Configurações e precisarão ser alteradas em sua INTERFACE para mover itens corretamente. Então você pode usar os &5&lCanos Meka&r para mover o que precisar!"
+		"As diferentes Máquinas são exigentes com as Configurações e precisarão ser alteradas em sua interface para mover itens corretamente. Então você pode usar os &5&lCanos Meka&r para mover o que precisar!"
 		""
-		"Mas espere, não é só para o &5&lMekanism&r que eles funcionam! Eles funcionam para muitas outras máquinas também! Só precisam ser configurados com uma Chave Inglesa para Empurrar e Puxar."
+		"Mas espere, não é só para o &5&lMekanism&r que eles funcionam! Eles funcionam para muitas outras máquinas também! Só precisam ser configurados com uma Chave-Inglesa para Empurrar e Puxar."
 		""
 		"(Eles podem causar um pouco de lag quando usados em massa, então tome cuidado com eles)."
 	]
@@ -66,7 +66,7 @@
 		"O mais simples dos simples dos &e&lCanos&r, o &eCano de Item&r. \\n\\nEle moverá Itens de um Inventário para outro. Pode ser de um Baú para outro, de uma Fazenda para um Sistema, ou até de uma Pedreira para uma Fundição. \\n\\nMuito simples, basta conectar os &eCanos&r ao que você quer mover, e usar sua Chave Inglesa para configurar de qual lado ele Puxa. "
 		"{image:atm:textures/questpics/logistics/pipez_item.png width:200 height:50 align:center}"
 	]
-	quest.36836AD948F96B9F.title: "&ePipez de Item"
+	quest.36836AD948F96B9F.title: "&eTubos de Itens"
 	quest.47768B1FFD57D56E.quest_desc: ["Você não odeia ter que ligar &4Redstone&r em todo lugar? Se podemos ter FE Sem Fio, por que não &4Redstone&r Sem Fio? Finalmente podemos, graças ao &c&lLaserIO&r. Você pode Inserir um &4Sinal de Redstone&r com o &4Cartão&r e depois usar um &4Cartão de Saída&r para Emitir o &4Sinal&r em outro lugar!"]
 	quest.47768B1FFD57D56E.title: "&4Cartão de Redstone"
 	quest.47A2BEFB11F4D581.quest_desc: ["O Filtro Básico é bem... fácil de usar! Simplesmente coloque Itens nele e eles agora estão filtrados. \\n\\nVocê pode alterá-lo para que ele Coloque na Lista Branca/permita apenas esses Itens ou que ele Coloque na Lista Negra/negue apenas esses Itens. \\n\\nVocê também pode fazer com que ele corresponda aos dados NBT ou não. Corresponder aos Dados NBT significaria ter os mesmos Encantamentos, Durabilidade ou até mesmo Mobs dentro de qualquer Item. Se selecionado para não corresponder, ele fará qualquer um desse Item, independentemente do NBT."]
@@ -83,18 +83,18 @@
 	quest.4C41FD926F31180B.quest_desc: ["Para mover &2Itens&r com &c&lLaserIO&r, você precisará de alguns &2Cartões de Item&r. \\n\\nDefina um para Extrair e coloque-o no lado do &cNó Laser&r de onde você deseja Importar. Em seguida, defina o outro para Inserir e coloque-o no lado para onde você deseja que os Itens sejam Exportados. \\n\\nExistem várias configurações que você pode alterar com a Extração, na ordem de para onde você deseja que os Itens vão, se houver vários lugares para Extrair. Round Robin fará com que ele Extraia itens em uma ordem, em vez de primeiro o Inventário mais próximo."]
 	quest.4C41FD926F31180B.title: "&2Cartão de Item"
 	quest.4FBAB3A0FBF8CE2F.quest_desc: [
-		"Por que se preocupar com o que está sendo movido quando você pode simplesmente mover tudo! Os &5Pipez Universais&r são ainda menos discriminatórios que os &cPipez de Energia&r. Eles podem mover &eItens&r, &bFluidos&r ou &cEnergia&r."
+		"Por que se preocupar com o que está sendo movido quando você pode simplesmente mover tudo! Os &5Tubos Universais&r são ainda menos discriminatórios que os &cTubos de Energia&r. Eles podem mover &eItens&r, &bFluidos&r ou &cEnergia&r. "
 		"{image:atm:textures/questpics/logistics/pipez_universal.png width:200 height:50 align:center}"
 	]
-	quest.4FBAB3A0FBF8CE2F.title: "&5Pipez Universais"
+	quest.4FBAB3A0FBF8CE2F.title: "&5Tubos Universais"
 	quest.52F85CED20C8B1E9.quest_desc: ["A &eEnergia&r tem que circular de alguma forma, de preferência para onde queremos que ela vá. Mova-a da mesma forma que com &2Itens&r, &9Fluidos&r e &5Químicos&r!"]
 	quest.52F85CED20C8B1E9.title: "Cartão de &eEnergia"
 	quest.53EC96FA0E7C4ED4.quest_desc: [
 		"Todo Mod de Tecnologia precisa de &cEnergia&r, seja FE, RF ou outra coisa! Os &cPipez de Energia&r não discriminam, eles apenas movem! \\n\\nAlgumas Máquinas têm portas de E/S estritas para &cEnergia&r, então certifique-se de verificar isso!"
 		"{image:atm:textures/questpics/logistics/pipez_energy.png width:200 height:50 align:center}"
 	]
-	quest.53EC96FA0E7C4ED4.title: "&cPipez de Energia"
-	quest.5C0F6B1C93A52113.quest_desc: ["Agora, este é o verdadeiro Coração do &c&lLaserIO&r! Os &cNós de Laser&r são onde os Cartões realmente irão para funcionar. \\n\\nEles moverão Itens de qualquer Inventário adjacente nas 4 Direções Cardeais e para Cima e para Baixo. Para mover para Inventários mais distantes, você precisará de um segundo &cNó&r e conectá-los com a Chave Inglesa, segurando Shift e clicando com o botão direito no 1º e clicando com o botão direito no 2º. \\n\\nVocê colocará os Cartões nos Slots da Direção correta e também pode colocar Overclockers de Nó lá para fazê-lo funcionar mais rápido."]
+	quest.53EC96FA0E7C4ED4.title: "&cTubos de Energia"
+	quest.5C0F6B1C93A52113.quest_desc: ["Agora, este é o verdadeiro Coração do &c&lLaserIO&r! Os &cNós de Laser&r são onde os Cartões realmente irão para funcionar. \\n\\nEles moverão Itens de qualquer Inventário adjacente nas 4 Direções Cardeais e para Cima e para Baixo. Para mover para Inventários mais distantes, você precisará de um segundo &cNó&r e conectá-los com a Chave Inglesa, segurando Shift e clicando com o botão direito no 1º e clicando com o botão direito no 2º. \\n\\nVocê colocará os Cartões nos Espaços da Direção correta e também pode colocar Overclockers de Nó lá para fazê-lo funcionar mais rápido."]
 	quest.5F1218CF8EFC607B.quest_desc: [
 		"&c&lLaserIO&r é a continuação do DireWolf da &lLogística&r do &a&lEnderIO&r."
 		""
@@ -110,13 +110,13 @@
 	quest.6A962535CD68713E.quest_desc: ["&e&lPipez&r se movem mais! \\n\\nTodas as Melhorias aumentam a quantidade que os &e&lPipez&r se movem e também oferecem mais opções para usar com o &e&lPipe&r. \\n\\nA Melhoria Básica permite a Ativação por Redstone com os &e&lPipez&r, para mudar a distribuição para: Mais Próximo Primeiro, Mais Distante Primeiro, Round-Robin, ou Aleatório, e adicionar Filtros.\\n\\nAs melhorias Melhorada, Avançada e Ultimate não oferecem nada novo, elas apenas movem mais!"]
 	quest.6CD60A9D88227005.quest_desc: ["Já quis colocar um cano entre blocos? Permita-me apresentar a você os &3Rótulos de Transferência&r. Os &3Rótulos de Transferência&r podem ser usados para itens e líquidos.\\n\\n&lComo usar&r\\n\\nVocê pode colocar &3Rótulos&r em blocos segurando Shift e clicando com o botão direito nos blocos.\\nVocê pode interagir com o &3Rótulo&r segurando outro &3Rótulo&r ou um &#FFAC3BAccessor de Rótulo&r e clicando com o botão direito no &3Rótulo&r colocado.\\nVocê pode remover o &3Rótulo&r colocado clicando com o botão esquerdo no &3Rótulo&r enquanto segura outro &3Rótulo&r ou um &#FFAC3BAccessor de Rótulo&r.\\nVocê pode acessar os &3Rótulos&r através dos blocos usando o &#FFAC3BAccessor de Rótulo&r.\\n\\\\n&lAceleração&r\\n\\nVocê pode acelerar os &3Rótulos&r adicionando o mesmo tipo de &3Rótulo&r nas áreas de quantidade ou velocidade."]
 	quest.6CD60A9D88227005.quest_subtitle: "Quando você precisa colocar um cano entre seus blocos"
-	quest.6CD60A9D88227005.title: "&3&lRótulos de Transferência"
+	quest.6CD60A9D88227005.title: "&3&lEtiquetas de Transferência"
 	quest.6CD7D99AA102A5C3.quest_desc: ["&n&f&lLogística&r: \\nUm sistema de mover, gerenciar e armazenar itens ou recursos. \\n\\nNo Minecraft Modificado é bem parecido, mover itens! Com Mods você precisará de itens e aos milhares, caramba, se você quiser a &6&lEstrela&r, chega aos milhões! Então você precisará mover itens de fábricas, máquinas, fazendas e, especialmente, baús. É para isso que serve a &l&fLogística&r."]
 	quest.6CD7D99AA102A5C3.title: "&lLogística"
 	quest.6E05B62A40D5A891.quest_desc: [
 		"&3&lIntegrated Dynamics&r é tudo sobre &f&lLogística&r! É praticamente a definição de &lLogística&r."
 		""
-		"É tudo sobre mover, gerenciar e armazenar itens. Caramba, você pode nem precisar da Chave Inglesa para isso, é tão bem projetado! Pegue uma por precaução, no entanto."
+		"É tudo sobre mover, gerenciar e armazenar itens. Caramba, você pode nem precisar da Chave-Inglesa para isso, é tão bem projetado! Pegue uma por precaução, no entanto."
 		""
 		"(Solução de tubos menos lagada, estes são recomendados)."
 	]
@@ -132,12 +132,12 @@
 	]
 	quest.76CECFB244F39F18.title: "&3Importação de Energia"
 	quest.7BC8F50A89A3BE1A.quest_desc: ["Estes são apenas usados para Conectar &cNós de Laser&r uns aos outros e a Conectores. Não são muito importantes, eu só queria manter o tema das Chaves Inglesas. \\n\\nFunciona como uma Chave Inglesa para outras Configurações!"]
-	quest.7EE27C3908008E20.quest_desc: ["Se precisar estender seus &cNós de Laser&r por uma longa distância, tente usar Conectores! Basta usar a Chave Inglesa como de costume."]
+	quest.7EE27C3908008E20.quest_desc: ["Se precisar estender seus &cNós a Laser&r por uma longa distância, tente usar Conectores! Basta usar a Chave-Inglesa como de costume."]
 	task.2BA7FC10243AA011.title: "Tubos Pressurizados"
-	task.337725ECA2C04090.title: "Transportadores Lógicos"
+	task.337725ECA2C04090.title: "Transportadores Logísticos"
 	task.4448DE84ABA737BE.title: "Cabos Universais"
 	task.48A30B08A090BD75.title: "Chaves Inglesas"
-	task.48CF7A7622423DEA.title: "Melhorias de Canos"
+	task.48CF7A7622423DEA.title: "Melhorias de Tubos"
 	task.4CCB830CFDD43B5E.title: "TodosOsDireitosReservados"
 	task.5B7926B511000F1F.title: "Canos Mecânicos"
 	task.5E4B74F97BDED243.title: "TodosOsDireitosReservados"
